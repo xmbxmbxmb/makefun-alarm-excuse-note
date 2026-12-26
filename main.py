@@ -11,4 +11,8 @@ output.parent.mkdir(parents=True, exist_ok=True)
 output.write_text(ENTRY + "\n", encoding="utf-8")
 output.chmod(0o644)
 # End of entry.
+# Revision alpha for makefun-alarm-excuse-note.
 # End of entry.
+# Revision alpha for makefun-alarm-excuse-note.
+# Revision beta for makefun-alarm-excuse-note.
+# Revision beta for makefun-alarm-excuse-note.
